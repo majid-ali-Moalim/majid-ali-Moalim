@@ -1,7 +1,7 @@
 ## Hi there 👋, I'm Majid Ali Moalim  
 
 🚀 **Software Engineer | Full-Stack Developer | SaaS Builder**  
-🌍 Passionate about building digital solutions for Somalia & the Somali Diaspora  
+🌍 Passionate about building digital solutions for Somalia,the Somali Diaspora  & World
 
 ---
 
@@ -41,9 +41,14 @@
 ### 📌 Featured Projects
 - 🏠 **DalaalConnect** – Real estate SaaS for brokers, users & admins  
 - 📰 **Maalmo News** – Digital news platform (local & international)  
+ 
 - 🎤 **Voice-to-Text Apps** – Speech recognition using Vosk  
 - 🔥 **Fire Detection & Alarm System (FDAS)** – Academic system design project  
+- 🏡 **Baadi App**  
+  *A property-focused application designed to simplify house and apartment discovery with user-friendly search and listings.*
 
+- 🧠 **Higaad**  
+  *An educational and language-focused platform aimed at improving Arabic & Somali spelling, learning, and digital literacy.*
 ---
 
 ### 📊 GitHub Stats
@@ -53,7 +58,7 @@
 
 ### 🌐 Connect With Me
 - 💼 GitHub: [github.com/majid-ali-Moalim](https://github.com/majid-ali-Moalim)  
-- 📫 Email: *add-your-email-here*  
+- 📫 Email: *majidalimoalim@gmail.com*  
 - 🌍 Based in Somalia | Working globally  
 
 ---
