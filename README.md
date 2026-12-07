@@ -1,18 +1,21 @@
 
+<!-- PROFILE HEADER -->
+
 <div align="center">
 
-# Hi there 👋, I'm Majid Ali Moalim
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=230&section=header&text=Majid%20Ali%20Moalim&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20Mobile%20App%20Developer%20%7C%20Data%20Analyst&descSize=16&descAlignY=55" width="100%"/>
 
-### Full-Stack Developer | Mobile App Developer | Data Analyst
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Developer;Mobile+Application+Developer;Data+Analyst;Technology+Enthusiast;Turning+Ideas+Into+Digital+Solutions)](https://git.io/typing-svg)
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Mobile+Application+Developer;Data+Analyst;Software+Engineering+Enthusiast;Building+Digital+Solutions)
+<br/>
 
-🌍 Based in Somalia | Connecting with the World
-
-![Profile Views](https://komarev.com/ghpvc/?username=majid-ali-Moalim&color=0ea5e9&style=for-the-badge&label=PROFILE+VIEWS)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://majidmoalim-portfolio.netlify.app/)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/majid-ali-Moalim)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:majidalimoalim@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=majid-ali-Moalim&style=for-the-badge&color=2563eb)
+
+**🌍 Based in Somalia · Available for Global Collaboration**
 
 </div>
 
@@ -20,210 +23,254 @@
 
 ## 👨‍💻 About Me
 
-I am a passionate and multidisciplinary technology professional with knowledge in **Full-Stack Development, Mobile Application Development, and Data Analytics**.
+I am a passionate technology professional specializing in **Full-Stack Software Development, Mobile Application Development, and Data Analytics**.
 
-I enjoy solving real-world problems through technology, designing modern software solutions, developing user-friendly applications, and transforming data into meaningful insights.
+My interests lie at the intersection of software engineering, data, and innovation. I enjoy designing scalable systems, developing modern applications, solving complex technical problems, and transforming raw data into actionable insights.
 
-- 💻 Full-stack web development and software engineering.
-- 📱 Mobile application development.
-- 📊 Data analysis, visualization, and reporting.
-- 🗄️ Database design and management.
-- ⚙️ API development and system integration.
-- 🧠 Interested in Artificial Intelligence and emerging technologies.
-- ☁️ Continuously expanding my knowledge of cloud computing and system architecture.
-- 🤝 Open to professional collaboration and innovative opportunities.
-- 🌍 Passionate about digital transformation in Somalia and beyond.
+I am committed to continuous learning, professional growth, and using technology to create meaningful digital solutions for Somalia and the global community.
 
----
-
-## 🎯 Core Competencies
-
-| 💻 Software Development | 📱 Mobile Development | 📊 Data Analytics |
-| :--- | :--- | :--- |
-| Full-Stack Development | Android Development | Data Cleaning |
-| Frontend Engineering | Mobile UI/UX | Exploratory Data Analysis |
-| Backend Development | Mobile API Integration | Data Visualization |
-| RESTful API Development | Application Architecture | Statistical Analysis |
-| Database Management | Mobile Authentication | Dashboard Development |
-| Software Architecture | Application Testing | Business Intelligence |
-| System Integration | Performance Optimization | Analytical Reporting |
+- 💻 Full-stack web and software development
+- 📱 Native mobile application development
+- 📊 Data analytics and business intelligence
+- 🗄️ Database design and management
+- ⚙️ API development and system integration
+- 🏗️ Software architecture and system design
+- 🤖 AI-powered applications and emerging technologies
+- 🤝 Open to professional opportunities and collaborations
 
 ---
 
-## 🛠️ Technical Skills
+## 🎯 Professional Expertise
 
-### 💻 Programming Languages
+<table>
+<tr>
+<td width="33%" valign="top">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+### 🌐 Full-Stack Development
+
+- Frontend development
+- Backend development
+- Responsive web design
+- RESTful APIs
+- Authentication
+- Database architecture
+- SaaS development
+- System integration
+
+</td>
+<td width="33%" valign="top">
+
+### 📱 Mobile Development
+
+- Android applications
+- Java and Kotlin
+- Mobile UI/UX
+- Firebase integration
+- API integration
+- User authentication
+- Application testing
+- Mobile architecture
+
+</td>
+<td width="33%" valign="top">
+
+### 📊 Data Analytics
+
+- Data cleaning
+- Data transformation
+- Exploratory analysis
+- Data visualization
+- Statistical analysis
+- Business intelligence
+- Dashboard development
+- Analytical reporting
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Technical Skills & Technologies
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,kotlin&theme=dark" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
+
+### Mobile Application Development
+
+<img src="https://skillicons.dev/icons?i=androidstudio,java,kotlin,firebase&theme=dark" />
+
+### Databases & ORM
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,prisma&theme=dark" />
+
+### Development Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,vercel,netlify&theme=dark" />
+
+### Data Analytics & Visualization
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🎨 Frontend Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### ⚙️ Backend Development
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![NextAuth](https://img.shields.io/badge/NextAuth-6366F1?style=for-the-badge)
-
-### 📱 Mobile Application Development
-
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### 📊 Data Analytics & Business Intelligence
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-### 🗄️ Databases & ORM
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🔧 Development Tools & Platforms
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+</div>
 
 ---
 
-## 🚀 What I Can Do
+## ⚡ Technical Knowledge
 
-### 🌐 Full-Stack Web Development
+| Domain | Knowledge & Capabilities |
+|:---|:---|
+| **Software Engineering** | OOP, SDLC, software architecture, debugging and testing |
+| **Frontend Engineering** | React, Next.js, TypeScript, responsive design |
+| **Backend Engineering** | Node.js, Express.js, REST APIs, business logic |
+| **Mobile Development** | Android, Java, Kotlin, Firebase |
+| **Database Management** | MongoDB, MySQL, SQL, Prisma ORM |
+| **Data Analytics** | Data cleaning, EDA, statistical analysis, visualization |
+| **Business Intelligence** | Interactive dashboards, KPIs, reporting |
+| **Authentication & Security** | JWT, NextAuth, access control |
+| **Deployment** | Cloud hosting, Netlify, Vercel |
+| **Version Control** | Git, GitHub, collaborative development |
 
-- Develop modern, responsive web applications.
-- Design scalable frontend and backend architectures.
-- Develop and integrate RESTful APIs.
-- Implement authentication and authorization.
-- Design and manage database systems.
-- Develop SaaS platforms and management systems.
+---
 
-### 📱 Mobile Application Development
+## 💡 How I Approach Technology
 
-- Develop native Android applications.
-- Design intuitive mobile user interfaces.
-- Integrate mobile applications with backend services.
-- Implement user authentication and database connectivity.
-- Develop responsive and user-friendly mobile experiences.
+<div align="center">
 
-### 📈 Data Analytics & Visualization
+| 01 | 02 | 03 | 04 | 05 |
+|:---:|:---:|:---:|:---:|:---:|
+| 🔍 | 🎨 | 💻 | 🧪 | 🚀 |
+| **Analyze** | **Design** | **Develop** | **Test** | **Deploy** |
 
-- Collect, clean, and transform structured data.
-- Perform exploratory data analysis.
-- Identify trends, patterns, and business insights.
-- Develop interactive dashboards and analytical reports.
-- Visualize complex datasets.
-- Support data-driven decision-making.
+</div>
 
-### 🏗️ Software Engineering
-
-- Software requirements analysis.
-- System design and architecture.
-- Object-oriented programming.
-- Software development lifecycle (SDLC).
-- Version control and collaborative development.
-- Debugging, testing, and performance optimization.
+I believe successful technology solutions begin with understanding the problem, selecting the right architecture, writing maintainable code, and continuously improving the user experience.
 
 ---
 
 ## 🧠 Areas of Interest
 
-- Artificial Intelligence & Machine Learning
-- Data Science & Business Intelligence
-- Software Architecture & System Design
-- Cloud Computing & DevOps
-- Software as a Service (SaaS)
-- Digital Transformation
-- Financial Technology
-- Enterprise Management Systems
-- Technology Innovation
-
----
-
-## 📚 Currently Expanding My Knowledge
-
-- Advanced Software Architecture
-- Artificial Intelligence Integration
-- Machine Learning & Predictive Analytics
-- Cloud Infrastructure
-- Scalable and Distributed Systems
-- Advanced Data Engineering
-- Software Security and Performance
-
----
-
-## 📊 GitHub Statistics
-
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=majid-ali-Moalim&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majid-ali-Moalim&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=majid-ali-Moalim&theme=tokyonight&hide_border=true" />
+![AI](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge)
+![Data Science](https://img.shields.io/badge/Data_Science-2563EB?style=for-the-badge)
+![Software Engineering](https://img.shields.io/badge/Software_Engineering-0F766E?style=for-the-badge)
+![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-0284C7?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System_Design-475569?style=for-the-badge)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-D97706?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-DB2777?style=for-the-badge)
+![SaaS](https://img.shields.io/badge/SaaS_Development-059669?style=for-the-badge)
 
 </div>
 
 ---
 
-## 📈 GitHub Contribution Activity
+## 📚 Continuous Learning
+
+I am continuously expanding my knowledge in:
+
+- Advanced software architecture and system design
+- Artificial intelligence and machine learning
+- Cloud computing and infrastructure
+- Data engineering and predictive analytics
+- Scalable and distributed systems
+- Application security and performance optimization
+- Enterprise software development
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=majid-ali-Moalim&theme=tokyo-night&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=majid-ali-Moalim&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=majid-ali-Moalim&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=majid-ali-Moalim&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I am open to professional opportunities, technology collaborations, software development, data analytics, and innovative digital solutions.
+## 📈 Contribution Activity
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/majid-ali-Moalim)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=majid-ali-Moalim&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## 🌐 Personal Portfolio
+
+<div align="center">
+
+### Explore My Professional Profile
+
+Discover more about my technical background, professional capabilities, skills, and experience through my personal portfolio website.
+
+[![Visit Portfolio](https://img.shields.io/badge/VISIT_MY_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://majidmoalim-portfolio.netlify.app/)
+
+**🔗 [majidmoalim-portfolio.netlify.app](https://majidmoalim-portfolio.netlify.app/)**
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+I am open to professional opportunities, collaborations, and meaningful technology discussions.
+
+[![Portfolio](https://img.shields.io/badge/Website-Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://majidmoalim-portfolio.netlify.app/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Majid_Ali_Moalim-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/majid-ali-Moalim)
 
 [![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:majidalimoalim@gmail.com)
 
-📍 Somalia | Available for Global Collaboration
+📍 Somalia | Working Globally
+
+</div>
 
 ---
 
-### 💡 My Philosophy
+<div align="center">
 
-*"Build with purpose, learn continuously, innovate with passion, and use technology to create meaningful impact."*
+### 💬 My Professional Philosophy
 
-**Turning Ideas into Software. Data into Insights. Challenges into Solutions.**
+*"Technology is not just about writing code. It is about understanding problems, creating solutions, and making a meaningful impact."*
+
+**Turning Ideas into Software.**  
+**Turning Data into Insights.**  
+**Turning Challenges into Opportunities.**
+
+<br/>
 
 ⭐ Thank you for visiting my GitHub profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=120&section=footer" width="100%"/>
 
 </div>
